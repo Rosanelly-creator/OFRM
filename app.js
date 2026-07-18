@@ -210,7 +210,7 @@ document.addEventListener("DOMContentLoaded", () => {
         div.dataset.id = id;
         div.className = "card group cursor-pointer w-60 rounded-xl overflow-hidden bg-white dark:bg-neutral-800 shadow-md hover:shadow-xl hover:-translate-y-2 hover:bg-zinc-50 dark:hover:bg-neutral-700 transition-all duration-300 flex flex-col items-center text-center pb-4";
         div.innerHTML = `
-            <img src="${img}" alt="${titulo}" class="${tall ? 'h-80' : 'h-36'} w-full object-cover">
+            <img src="${img}" alt="${titulo}" class="${tall ? 'h-80 card-img-tall' : 'h-36 card-img-normal'} w-full object-cover">
             <h3 class="mt-3 font-bold text-sm px-3">${titulo}</h3>
             ${subtitulo ? `<p class="text-zinc-500 dark:text-zinc-400 text-sm px-3 mt-1">${subtitulo}</p>` : ""}
         `;
