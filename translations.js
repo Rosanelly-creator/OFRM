@@ -1,0 +1,128 @@
+/* ==========================================================
+   TEXTOS DE INTERFAZ (nav, hero, botones, modales genéricos)
+   ========================================================== */
+const T = {
+    es: {
+        pageTitle: "Voley Femenino - Turquía",
+        nav: { inicio: "Inicio", partidos: "Partidos", jugadoras: "Jugadoras", viajes: "Viajes", destinos: "Destinos" },
+        login: "Iniciar sesión",
+        heroPrefix: "Pasión por el",
+        heroHighlight: "Voley Turco",
+        heroText: '¡Acompaña a las "Sultanas de la Red" en su camino a la gloria! Viajes, entradas y experiencias exclusivas.',
+        sec: { partidos: "Próximos Partidos", jugadoras: "Jugadoras Destacadas", viajes: "Viajes Disponibles", destinos: "Destinos en Turquía" },
+        teamPrefix: "Turquía",
+        footerCopy: "© 2026 Voley Femenino de Turquía | Todos los derechos reservados",
+        footerProject: "Proyecto - Ingeniería Gráfica",
+        modalDefaultTitle: "Información",
+        modalDesc: {
+            partidos: "Detalles técnicos del encuentro internacional.",
+            jugadoras: "Conoce más de cerca a tu atleta favorita.",
+            viajes: "Plan de viaje exclusivo para acompañar a la selección.",
+            destinos: "Descubre las maravillas de esta hermosa región."
+        },
+        fields: {
+            partidos: { fecha: "📅 Fecha:", hora: "⏰ Hora:", lugar: "📍 Lugar:", extra: "💡 Info adicional:" },
+            jugadoras: { posicion: "🏐 Posición:", nombre: "🌙 Nombre Completo:", edad: "⏳ Edad / Cumpleaños:", hobby: "🎨 Hobbie:", ingreso: "🚀 Inicios e Ingreso:", personalidad: "🧠 Personalidad:", trayectoria: "✨ Trayectoria:" },
+            viajes: { estadia: "⏳ Estadía:", hotel: "🏨 Hotel:", tours: "🗺️ Tours Incluidos:", costo: "💰 Costo Base:", detalles: "📋 Detalles del servicio:" },
+            destinos: { resena: "📍 Reseña Histórica:", lugares: "🏛️ Imperdibles:", zonas: "🌆 Zonas Destacadas:", tipTour: "🎯 Enfoque del Tour:" }
+        },
+        formPromptDefault: "¿Te interesa este paquete? Déjanos tus datos de contacto:",
+        formPromptDestino: "¿Deseas armar un tour por esta ciudad? Déjanos tus datos.",
+        formName: "Tu Nombre",
+        formEmail: "Tu Correo electrónico",
+        formSubmit: "Solicitar Información",
+        formAlert: "¡Solicitud enviada con éxito! Nos contactaremos pronto.",
+        loginTitle: "Iniciar Sesión",
+        loginUser: "Usuario",
+        loginPass: "Contraseña",
+        loginSubmit: "Ingresar",
+        welcomeTitle: "¡Bienvenido, {name}! 🎉",
+        welcomeThanks: "Gracias por iniciar sesión en Voley en Turquía.",
+        welcomePriority: "A partir de este momento, tienes prioridad alta. Estaremos sumamente atentos a todas tus solicitudes de información para asistirte en segundos. 🚀",
+        welcomeButton: "¡Excelente!",
+        timerLoginTitle: "¡Inicia sesión para atención prioritaria! 🚀",
+        greetingPrefix: "Hola,"
+    },
+    en: {
+        pageTitle: "Women's Volleyball - Turkey",
+        nav: { inicio: "Home", partidos: "Matches", jugadoras: "Players", viajes: "Trips", destinos: "Destinations" },
+        login: "Log In",
+        heroPrefix: "Passion for",
+        heroHighlight: "Turkish Volleyball",
+        heroText: 'Join the "Sultans of the Net" on their road to glory! Trips, tickets, and exclusive experiences.',
+        sec: { partidos: "Upcoming Matches", jugadoras: "Featured Players", viajes: "Available Trips", destinos: "Destinations in Turkey" },
+        teamPrefix: "Turkey",
+        footerCopy: "© 2026 Turkish Women's Volleyball | All rights reserved",
+        footerProject: "Project - Graphic Engineering",
+        modalDefaultTitle: "Information",
+        modalDesc: {
+            partidos: "Technical details of the international match.",
+            jugadoras: "Get to know your favorite athlete up close.",
+            viajes: "Exclusive trip plan to follow the national team.",
+            destinos: "Discover the wonders of this beautiful region."
+        },
+        fields: {
+            partidos: { fecha: "📅 Date:", hora: "⏰ Time:", lugar: "📍 Venue:", extra: "💡 Extra info:" },
+            jugadoras: { posicion: "🏐 Position:", nombre: "🌙 Full Name:", edad: "⏳ Age / Birthday:", hobby: "🎨 Hobbies:", ingreso: "🚀 Beginnings & Debut:", personalidad: "🧠 Personality:", trayectoria: "✨ Career:" },
+            viajes: { estadia: "⏳ Stay:", hotel: "🏨 Hotel:", tours: "🗺️ Included Tours:", costo: "💰 Base Price:", detalles: "📋 Service Details:" },
+            destinos: { resena: "📍 Historical Overview:", lugares: "🏛️ Must-See:", zonas: "🌆 Notable Areas:", tipTour: "🎯 Tour Focus:" }
+        },
+        formPromptDefault: "Interested in this package? Leave us your contact details:",
+        formPromptDestino: "Want to plan a tour of this city? Leave us your details.",
+        formName: "Your Name",
+        formEmail: "Your Email",
+        formSubmit: "Request Information",
+        formAlert: "Request sent successfully! We'll be in touch soon.",
+        loginTitle: "Log In",
+        loginUser: "Username",
+        loginPass: "Password",
+        loginSubmit: "Sign In",
+        welcomeTitle: "Welcome, {name}! 🎉",
+        welcomeThanks: "Thanks for logging in to Volleyball in Turkey.",
+        welcomePriority: "From now on, you have high priority. We'll be watching closely for all your information requests so we can assist you within seconds. 🚀",
+        welcomeButton: "Great!",
+        timerLoginTitle: "Log in for priority support! 🚀",
+        greetingPrefix: "Hi,"
+    },
+    tr: {
+        pageTitle: "Kadın Voleybolu - Türkiye",
+        nav: { inicio: "Ana Sayfa", partidos: "Maçlar", jugadoras: "Oyuncular", viajes: "Geziler", destinos: "Rotalar" },
+        login: "Giriş Yap",
+        heroPrefix: "Türk Voleybolu'na",
+        heroHighlight: "Tutku",
+        heroText: '"Filenin Sultanları" ile zafere giden yolda onlara eşlik edin! Geziler, biletler ve özel deneyimler.',
+        sec: { partidos: "Yaklaşan Maçlar", jugadoras: "Öne Çıkan Oyuncular", viajes: "Mevcut Geziler", destinos: "Türkiye'deki Rotalar" },
+        teamPrefix: "Türkiye",
+        footerCopy: "© 2026 Türkiye Kadın Voleybolu | Tüm hakları saklıdır",
+        footerProject: "Proje - Grafik Mühendisliği",
+        modalDefaultTitle: "Bilgi",
+        modalDesc: {
+            partidos: "Uluslararası maçın teknik detayları.",
+            jugadoras: "Favori sporcunu daha yakından tanı.",
+            viajes: "Milli takımı takip etmek için özel gezi planı.",
+            destinos: "Bu güzel bölgenin harikalarını keşfet."
+        },
+        fields: {
+            partidos: { fecha: "📅 Tarih:", hora: "⏰ Saat:", lugar: "📍 Yer:", extra: "💡 Ek Bilgi:" },
+            jugadoras: { posicion: "🏐 Pozisyon:", nombre: "🌙 Tam Adı:", edad: "⏳ Yaş / Doğum Günü:", hobby: "🎨 Hobiler:", ingreso: "🚀 Başlangıç ve Debüt:", personalidad: "🧠 Kişilik:", trayectoria: "✨ Kariyer:" },
+            viajes: { estadia: "⏳ Konaklama:", hotel: "🏨 Otel:", tours: "🗺️ Dahil Turlar:", costo: "💰 Taban Fiyat:", detalles: "📋 Hizmet Detayları:" },
+            destinos: { resena: "📍 Tarihi Özet:", lugares: "🏛️ Kaçırılmaması Gerekenler:", zonas: "🌆 Öne Çıkan Bölgeler:", tipTour: "🎯 Tur Odağı:" }
+        },
+        formPromptDefault: "Bu pakete ilgi duyuyor musun? Bize iletişim bilgilerini bırak:",
+        formPromptDestino: "Bu şehir için bir tur planlamak ister misin? Bilgilerini bırak.",
+        formName: "Adın",
+        formEmail: "E-posta Adresin",
+        formSubmit: "Bilgi İste",
+        formAlert: "Talebiniz başarıyla gönderildi! Yakında sizinle iletişime geçeceğiz.",
+        loginTitle: "Giriş Yap",
+        loginUser: "Kullanıcı Adı",
+        loginPass: "Şifre",
+        loginSubmit: "Giriş",
+        welcomeTitle: "Hoş geldin, {name}! 🎉",
+        welcomeThanks: "Türkiye'de Voleybol'a giriş yaptığın için teşekkürler.",
+        welcomePriority: "Bu andan itibaren yüksek önceliğe sahipsin. Taleplerine saniyeler içinde yanıt verebilmek için seni yakından takip edeceğiz. 🚀",
+        welcomeButton: "Harika!",
+        timerLoginTitle: "Öncelikli destek için giriş yap! 🚀",
+        greetingPrefix: "Merhaba,"
+    }
+};
